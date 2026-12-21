@@ -1,0 +1,5 @@
+# stratum_server.py uses only Python stdlib (asyncio, hashlib, struct, etc.)
+# No runtime dependencies required.
+
+# ── Optional: development / testing ──────────────────────────────────────────
+pytest>=8.0

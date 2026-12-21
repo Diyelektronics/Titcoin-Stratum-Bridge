@@ -1,0 +1,33 @@
+{
+  "btcd": [
+    {
+      "url":    "127.0.0.1:8538",
+      "auth":   "rpcuser",
+      "pass":   "rpcpassword",
+      "notify": true
+    }
+  ],
+
+  "btcaddress":      "YOUR_TITCOIN_WALLET_ADDRESS",
+  "pooltag":         "DIY-EleKtronics",
+  "btcsig":          "/DIY EleKtronics ESP32/",
+  "donation":        0.0,
+
+  "nonce1length":    4,
+  "nonce2length":    8,
+
+  "serverurl":       ["127.0.0.1:3335"],
+
+  "mindiff":         0.0001,
+  "startdiff":       0.0001,
+  "maxdiff":         0,
+  "highdiff":        1000000,
+
+  "update_interval": 30,
+  "blockpoll":       100,
+
+  "version_mask":    "1fffe000",
+
+  "zmqblock":        "tcp://127.0.0.1:28332",
+  "logdir":          "logs-esp32"
+}
